@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:5000/api/games";
+const API_URL = "https://gametracker-backend.onrender.com/api/games";
 
 // Obtener todos los juegos
 export async function fetchGames() {
@@ -41,4 +41,3 @@ export async function deleteGame(id) {
 
   return await res.json();
 }
-
