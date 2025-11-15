@@ -1,0 +1,9 @@
+# Forzar LF para archivos JSON y evitar M fantasma
+*.json text eol=lf
+
+# Otros archivos importantes de Node
+*.js text eol=lf
+*.jsx text eol=lf
+
+# Ignorar cambios de permisos
+* -text

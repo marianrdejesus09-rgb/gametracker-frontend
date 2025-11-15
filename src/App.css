@@ -1,38 +1,44 @@
-.App {
-  text-align: center;
+body {
+  background-color: #1a001a;
+  color: #e0b3ff;
+  font-family: 'Minecraft', monospace;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.game-card {
+  background-color: #330033;
+  margin: 20px auto;
+  padding: 15px;
+  border-radius: 10px;
+  max-width: 500px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.review-card {
+  background-color: #660066;
+  margin: 10px 0;
+  padding: 8px;
+  border-radius: 8px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.review-form input,
+.review-form textarea {
+  display: block;
+  width: 100%;
+  margin-bottom: 5px;
+  padding: 5px;
+  border-radius: 5px;
+  border: none;
 }
 
-.App-link {
-  color: #61dafb;
+button {
+  background-color: #660066;
+  color: #e0b3ff;
+  border: none;
+  padding: 5px 10px;
+  margin-right: 5px;
+  cursor: pointer;
+  border-radius: 5px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+button:hover {
+  background-color: #990099;
 }
