@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/gametracker-frontend/static/css/main.f531720b.css",
+    "main.js": "/gametracker-frontend/static/js/main.183997fb.js",
+    "index.html": "/gametracker-frontend/index.html",
+    "main.f531720b.css.map": "/gametracker-frontend/static/css/main.f531720b.css.map",
+    "main.183997fb.js.map": "/gametracker-frontend/static/js/main.183997fb.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f531720b.css",
+    "static/js/main.183997fb.js"
+  ]
+}
